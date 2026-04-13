@@ -1,0 +1,19 @@
+cabal-version:   3.16
+name:            opdt
+version:         0.1.0.0
+license:         NONE
+author:          Jaro Reinders
+maintainer:      code@jaro.addy.io
+build-type:      Simple
+extra-doc-files: CHANGELOG.md
+
+common warnings
+    -- ghc-options: -Wall
+
+executable opdt
+    import:           warnings
+    main-is:          Main.hs
+    other-modules:    Dep, Common
+    build-depends:    base ^>=4.20.2.0
+    hs-source-dirs:   app
+    default-language: GHC2024
